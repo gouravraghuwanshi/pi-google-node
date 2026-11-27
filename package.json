@@ -1,0 +1,19 @@
+{
+  "name": "pi-google-node",
+  "version": "0.1.0",
+  "description": "Google Calendar, Gmail, Tasks, Drive, Contacts, Forms, Docs & Sheets for Pi — pure Node, zero dependencies, works on Android (Saturn Agent / Termux).",
+  "keywords": ["pi-package", "pi", "google", "gmail", "calendar", "drive", "android", "termux"],
+  "license": "MIT",
+  "author": "gouravraghuwanshi",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/gouravraghuwanshi/pi-google-node.git" },
+  "homepage": "https://github.com/gouravraghuwanshi/pi-google-node",
+  "bugs": { "url": "https://github.com/gouravraghuwanshi/pi-google-node/issues" },
+  "bin": { "pi-google-node": "cli.js" },
+  "files": ["cli.js", "lib", "extensions", "README.md", "LICENSE", "CHANGELOG.md"],
+  "pi": { "extensions": ["./extensions"] },
+  "peerDependencies": { "typebox": "*" },
+  "peerDependenciesMeta": { "typebox": { "optional": true } },
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test.js" }
+}
